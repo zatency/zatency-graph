@@ -206,5 +206,24 @@ curl -X DELETE http://localhost:8081/v1/documents \
 * **`GET /ready`** — Readiness probe verifying backing store connectivity.
 * **`GET /metrics`** — Prometheus exposition endpoint (`zatency_graph_requests_total`, `zatency_graph_retrieval_seconds`).
 
+---
+
+## Open-Core vs. Enterprise Edition
+
+| Capability | Community Edition (Apache 2.0) | Zatency Graph Enterprise |
+| :--- | :---: | :---: |
+| MongoDB Atlas Vector Search & Voyage AI retrieval | ✅ | ✅ |
+| Pre-retrieval `tenant_id` & `allowed_roles` RBAC filters | ✅ | ✅ |
+| Hybrid RRF (Dense + BM25) & multi-hop property graph | ✅ | ✅ |
+| Inline source citations (`doc_id`, `page`, `graph_path`) | ✅ | ✅ |
+| Automated PDF / Office / OCR layout-aware ingestion | Roadmap | ✅ |
+| Live OAuth2 / OIDC IdP group sync (Okta, Entra ID) | — | ✅ |
+| NLI sentence-level hallucination & grounding verifier | — | ✅ |
+| Immutable SOC 2 / HIPAA / EU AI Act retrieval audit logs | — | ✅ |
+
+Need dedicated VPC deployment, custom ontology extraction, or enterprise SLAs?  
+👉 **[Schedule an Architecture Session at zatency.com](https://zatency.com/contact)**
+
+
 ## License
 Licensed under the [Apache License 2.0](LICENSE).
